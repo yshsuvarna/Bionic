@@ -1,0 +1,7 @@
+This is a sample text file for testing the Bionic Text converter.
+
+It contains multiple paragraphs with various words of different lengths. The purpose is to demonstrate how the bionic text conversion works by bolding the first portion of each word.
+
+Some words are short, others are longer. The algorithm should handle all of them appropriately, making the text easier to read by guiding the eye to the most important parts of each word.
+
+This technology can significantly improve reading speed and comprehension for many users.
